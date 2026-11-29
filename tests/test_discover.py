@@ -94,6 +94,36 @@ def test_retry_after_on_429():
     assert 7 in t.sleeps
 
 
+def test_retry_after_in_json_body():
+    """OpenAlex puts the wait in the JSON body rather than a Retry-After header."""
+    busy = Response(429, {}, json.dumps({"error": "Rate limit exceeded", "retryAfter": 32}).encode())
+    net = FakeNet([("https://example.org/api", [busy, ok({"done": True})])])
+    t = FakeTime()
+    assert json.loads(client(net, t).get("https://example.org/api")) == {"done": True}
+    assert 32 in t.sleeps
+
+
+def test_retry_wait_falls_back_and_caps():
+    assert ds.retry_wait(Response(429, {}, b"not json")) is None
+    assert ds.retry_wait(Response(429, {}, b'{"retryAfter": "soon"}')) is None
+    net = FakeNet([("https://example.org/api", [Response(429, {}, b'{"retryAfter": 9999}'), ok({})])])
+    t = FakeTime()
+    client(net, t).get("https://example.org/api")
+    assert 60 in t.sleeps and 9999 not in t.sleeps
+
+
+def test_openalex_api_key_only_when_set(monkeypatch):
+    route = [("https://api.openalex.org/works", ok({"results": []}))]
+    monkeypatch.delenv("OPENALEX_API_KEY", raising=False)
+    net = FakeNet(list(route))
+    ds.search_openalex(client(net), "x", 5, None)
+    assert "api_key" not in net.calls[-1][0]
+    monkeypatch.setenv("OPENALEX_API_KEY", "test-key")
+    net = FakeNet(list(route))
+    ds.search_openalex(client(net), "x", 5, None)
+    assert "api_key=test-key" in net.calls[-1][0]
+
+
 def test_user_agent_has_no_personal_details(monkeypatch):
     monkeypatch.delenv("DISCOVERY_CONTACT_EMAIL", raising=False)
     net = FakeNet([("https://api.crossref.org/works", ok({"message": {"items": []}}))])

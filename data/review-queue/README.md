@@ -39,6 +39,7 @@ Optional environment variables:
 |---|---|
 | `DISCOVERY_CONTACT_EMAIL` | Sent to Crossref and OpenAlex as `mailto`, which gets faster service. Only set this if you're happy to share that address with them. |
 | `GITHUB_TOKEN` | Raises GitHub's search limit from 10 to 30 requests a minute. |
+| `OPENALEX_API_KEY` | Your own free OpenAlex API key, for a higher daily limit. You create it yourself on openalex.org; the script never signs up for one. Keep it out of the repo. |
 
 ## What the script does and doesn't do
 
