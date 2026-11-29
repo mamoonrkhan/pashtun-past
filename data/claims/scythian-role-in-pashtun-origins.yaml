@@ -12,7 +12,9 @@ discussion: >
   the Saka languages. Some linguists have proposed that Pashto comes from a Saka
   dialect, or was in close contact with one. Saka groups lived right next to the
   Pashtun homeland, in Sakastan beside Arachosia, and Saka kings ruled Gandhara
-  and Arachosia in the 1st century BCE. More broadly, Scythians strongly
+  and Arachosia in the 1st century BCE. Judging by their names, the Saka rulers of
+  Sakastan and Arachosia spoke a Saka dialect, though a ruling family's language
+  says little about what ordinary people spoke. More broadly, Scythians strongly
   influenced the Iranian world in the 1st millennium BCE. About half or more
   of Pashtun men carry the Y-chromosome lineage R1a (two studies), and Saka men buried in
   Kyrgyzstan also carried an R1a sub-branch, although R1a is far too widespread
@@ -88,6 +90,11 @@ citations:
     relation: context
     locator: § 1 (Part 4 of Kuz'mina's book)
     note: Kuz'mina's model of an east-Iranian split between steppe nomads ("ancestors of the Scythians") and southward migrants, 13th–8th centuries BCE.
+  - source: dobbins-1972
+    evidence_level: secondary-scholarship
+    relation: context
+    locator: ch. IV, pp. 49–50
+    note: The Saka rulers of Sakastan-Arachosia (Azes group) have names explained from Khotanese Saka, so they "spoke a Saka dialect, not Parthian".
   - source: haber-2012
     evidence_level: peer-reviewed-genetics
     relation: context
