@@ -9,20 +9,25 @@ statement: >
   Forms of the name "Afghan" may occur in sources older than the 10th century. The
   6th-century Sanskrit Bṛhat Saṃhitā of Varāhamihira lists, among peoples assigned
   to the planet Ketu, one that Kern's 19th-century English translation renders as
-  "Afghans" (the Sanskrit form is usually given as Avagāṇa). A form "Abgān" has
+  "Afghans" (another translation keeps the Sanskrit name, Avagāṇa). A form "Abgān" has
   also been reported in Bactrian documents from northern Afghanistan.
 discussion: >
   The Sanskrit list is real, but "Afghans" is the translator's identification of a
-  Sanskrit name, and the translation page doesn't show the Sanskrit word. Kern also
-  renders other names in the same chapter as "Scythians" and "Greeks". The Bactrian
-  form has no source here yet. Similar-sounding names can be coincidences, as the
+  Sanskrit name. A second, independent translation (Iyer 1884) keeps the Sanskrit
+  name, "Avagana", in the same verse, and the name also appears in a chapter on
+  comets, next to the Cholas and the Chinese. So the Sanskrit word is Avagāṇa;
+  whether it means the Afghans is Kern's interpretation, which a modern study should
+  confirm or reject. Kern also renders other names in the same chapter as
+  "Scythians" and "Greeks". The Bactrian form has no source here yet. Similar-sounding names can be coincidences, as the
   Paktyes question shows, so both need checking in reliable editions.
 status: unverified
 verification_note: >
   UNVERIFIED — needs source check: Kern's translation was read (ch. XVI, vv. 38–39,
-  p. 235). Still needed: the Sanskrit word in the original (Kern's 1865 edition or a
-  modern one), a modern study of the identification, and the Bactrian document(s)
-  with "Abgān" in Sims-Williams's editions.
+  p. 235). Iyer's 1884 translation, read 2026-11-29 (ch. XVI v. 38, pp. 96–97; ch. XI
+  v. 61, p. 75), gives the name as "Avagana". Still needed: a modern study of the
+  identification, and the Bactrian document(s) with "Abgān" in Sims-Williams's
+  editions or his 2002 paper "Ancient Afghanistan and its invaders" (Proceedings of
+  the British Academy 116, in the review queue; its sites block automated readers).
 strength: weak
 category: history
 populations: [pashtuns]
@@ -33,6 +38,11 @@ citations:
     relation: supports
     locator: ch. XVI, vv. 38–39, p. 235
     note: "Domain of Ketu: \"…the Pahlavas, Çvetas, Huns, Colas, Afghans, the Desert, Chinese…\" (translator's rendering)."
+  - source: iyer-1884
+    evidence_level: primary-historical-text
+    relation: context
+    locator: ch. XVI, v. 38, pp. 96–97; ch. XI, v. 61, p. 75
+    note: The same verse in an independent translation, which keeps the Sanskrit name "Avagana" rather than translating it.
 period:
   start: 500
   end: 600
