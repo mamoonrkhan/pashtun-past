@@ -14,13 +14,19 @@ statement: >
 discussion: >
   Elphinstone called it "a rude system of customary law", which reflects a
   colonial-era viewpoint rather than a neutral description. His account is an
-  outsider's summary; modern studies of Pashtunwali, and Pashtun descriptions of it,
-  should be added.
+  outsider's summary.
+
+  A modern summary (Karrer 2012, drawing on Rzehak 2011 and Glatzer 2000) describes
+  Pashtunwali as an unwritten code centred on honour (nang). Its main ideas include
+  hospitality (melmastia), revenge (badal) and forgiveness (nanawatay). It also notes
+  that Pashtuns don't often use the word "Pashtunwali" itself, though they hold the
+  idea. Studies by Pashtun authors should still be added.
 status: unverified
 verification_note: >
   UNVERIFIED — needs source check: read in the OCR text of the 1815 edition (code:
   c. p. 165; hospitality: the section on the laws of hospitality, page not
-  recoverable from the OCR). Add modern scholarship on Pashtunwali.
+  recoverable from the OCR). Karrer 2012 (read 2026-11-29) added as modern context;
+  studies by Pashtun authors would still help.
 strength: strong
 category: history
 populations: [pashtuns]
@@ -37,6 +43,11 @@ citations:
     relation: supports
     locator: c. p. 165; section on the laws of hospitality
     note: "\"their peculiar code … is the Pooshtoonwullee or usage of the Afghauns\"; \"A man's bitterest enemy is safe, while he is under his roof\"."
+  - source: karrer-2012
+    evidence_level: secondary-scholarship
+    relation: context
+    locator: ch. 1, ¶ 7
+    note: Pashtunwali as an unwritten code centred on nang (honour); the term itself "is not commonly used by Pashtuns" (citing Glatzer 2000).
 related_claims:
   - claim: jirga-recorded-1815
     relation: supports

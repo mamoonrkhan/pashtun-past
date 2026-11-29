@@ -11,11 +11,18 @@ statement: >
 discussion: >
   This is an outsider's description from the early 19th century, based on a short
   embassy and on informants, so it reflects his viewpoint and the tribes he heard
-  most about. Modern sources on how jirgas work today should be added.
+  most about.
+
+  The jirga is still in use. A modern study (Karrer 2012, drawing on Wardak 2003)
+  describes it as an assembly that reaches decisions by consensus rather than by
+  vote, is open in principle to all adult men, and whose decisions are treated as
+  binding. It has become close to a "national institution" in Afghanistan, not only
+  among Pashtuns.
 status: unverified
 verification_note: >
   UNVERIFIED — needs source check: read in the OCR text of the 1815 edition
-  (c. pp. 159–160). Add a modern anthropological source on the jirga.
+  (c. pp. 159–160). Karrer 2012 (read 2026-11-29) added as modern context; a fuller
+  anthropological study of the jirga would still help.
 strength: strong
 category: history
 populations: [pashtuns]
@@ -32,4 +39,9 @@ citations:
     relation: supports
     locator: c. pp. 159–160
     note: "\"The internal government of the Oolooss is carried on by the Khauns, and by assemblies of the heads of divisions. These assemblies are called Jeergas.\""
+  - source: karrer-2012
+    evidence_level: secondary-scholarship
+    relation: context
+    locator: ch. 1, ¶ 4 and ¶ 9
+    note: The jirga today decides by consensus, not vote, and is close to a "national institution" (citing Wardak 2003).
 tags: [society, jirga]
