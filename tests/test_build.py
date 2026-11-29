@@ -177,4 +177,7 @@ def test_help_page_lists_priority_reading_and_gaps(tmp_path):
     build(out=out)
     page = (out / "help.html").read_text()
     assert "A Historical Grammar of Pashto" in page          # top of the reading list
-    assert "claims/indo-scythians-ruled-northwest.html" in page  # weakly supported claim
+    weak = [yaml.safe_load(f.read_text())["id"] for f in sorted((ROOT / "data" / "claims").glob("*.yaml"))
+            if yaml.safe_load(f.read_text())["strength"] in ("weak", "unknown")]
+    assert weak, "the seed data should include at least one weak or unrated claim"
+    assert all(f"claims/{cid}.html" in page for cid in weak)   # every weak/unrated claim is listed

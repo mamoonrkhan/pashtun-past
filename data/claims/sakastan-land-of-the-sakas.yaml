@@ -9,15 +9,19 @@ statement: >
   by Isidore of Charax around the turn of the era. Sakastan bordered Arachosia
   (the Kandahar region), part of the later Pashtun heartland.
 discussion: >
-  When Sakas first settled here is debated. The usual view links it to Saka
-  migrations in the late 2nd century BCE; Thomas (1906) argued they were present
-  earlier. Thomas's study is more than a century old, so later scholarship should
-  be added before relying on his dating.
+  When Sakas first settled here is debated. Thomas (1906) argued they were present
+  much earlier, possibly settled there by the Persian king Darius I. A later study of
+  the coins (Dobbins 1972, following Daffina 1967) finds no real basis for that
+  theory. It finds no sign of lasting Saka settlement south of the Oxus river before
+  about 130 BCE, and dates the first Saka coins in Sakastan to perhaps 115 BCE.
+  Dobbins dates Isidore of Charax's mention of "the Sakastane of the Sakai Skythai" to
+  no earlier than about 26 BCE; Daffina put it shortly before 77 CE.
 status: unverified
 verification_note: >
   UNVERIFIED — needs source check: Thomas 1906, pp. 188–191, was read in a
-  scan. Add modern scholarship on the date of Saka settlement in Sistan, and
-  ideally the passage in Isidore of Charax (Parthian Stations).
+  scan; Dobbins 1972, pp. 50–51, in the repository's OCR text (2026-11-29). Still
+  useful: scholarship since 1972 on the date of Saka settlement in Sistan, and the
+  passage in Isidore of Charax (Parthian Stations, § 18).
 strength: strong
 category: history
 populations: [saka]
@@ -36,4 +40,12 @@ citations:
     note: >
       Sakas settled "in this region, afterwards known as Sakastana, now Sistan";
       the name "is first recorded by Isidor of Charax in the time of Augustus".
+  - source: dobbins-1972
+    evidence_level: secondary-scholarship
+    relation: supports
+    locator: pp. 50–51
+    note: >
+      The earliest literary notice of Sakas in Drangiana/Sakastan is Isidore of Charax's "Sakastane
+      of the Sakai Skythai"; no evidence of permanent Saka settlement south of the Oxus before
+      c. 130 BCE; first Saka coins in the region perhaps c. 115 BCE.
 tags: [toponym, saka]

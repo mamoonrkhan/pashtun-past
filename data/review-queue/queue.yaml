@@ -120,24 +120,6 @@
   reviewer_note: Would strengthen saka-languages-eastern-iranian. MDPI returned 403 to the pre-check;
     needs a human reader.
   key: doi:10.3390/rel17030295
-- suggested_id: dobbins-1972
-  title: 'Coinage and epigraphy of the Sakas and Pahlavas: a reconstruction of the political chronology'
-  authors:
-  - Dobbins, Keith Walton
-  year: 1972
-  venue: Australian National University (thesis)
-  doi: 10.25911/5d74e316cdeac
-  url: null
-  source_type: thesis
-  key: doi:10.25911/5d74e316cdeac
-  status: pending
-  found_via:
-  - 'manual: Scythian/Saka research 2026-11-26 (could not be read: host blocks AI agents or file unavailable)'
-  score: 11
-  first_seen: '2026-11-26'
-  summary: ''
-  reviewer_note: Numismatic chronology of the Saka and Pahlava kings; would help source indo-scythians-ruled-northwest.
-    ANU repository file did not download for the pre-check.
 - suggested_id: kullanda-2014
   title: External relations of Scythian
   authors:
@@ -3627,6 +3609,24 @@
   summary: ''
   reviewer_note: ''
   key: title:this citadel some bactrian ownership and identification inscriptions
+- suggested_id: dobbins-1972
+  title: 'Coinage and epigraphy of the Sakas and Pahlavas: a reconstruction of the political chronology'
+  authors:
+  - Dobbins, Keith Walton
+  year: 1972
+  venue: Australian National University (thesis)
+  doi: 10.25911/5d74e316cdeac
+  url: null
+  source_type: thesis
+  key: doi:10.25911/5d74e316cdeac
+  status: promoted
+  found_via:
+  - 'manual: Scythian/Saka research 2026-11-26 (could not be read: host blocks AI agents or file unavailable)'
+  score: 11
+  first_seen: '2026-11-26'
+  summary: ''
+  reviewer_note: 'Covered by data/sources/dobbins-1972.yaml: the same work, or a chapter of it (cite it
+    with a chapter locator). Marked by tidy.'
 - suggested_id: dzitstsoity-2026
   title: On the dialectal division of Scythian
   authors:

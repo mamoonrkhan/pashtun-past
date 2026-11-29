@@ -10,19 +10,29 @@ statement: >
   Kushan rule.
 discussion: >
   This is widely stated, mainly on the evidence of coins and inscriptions, but
-  the dates of individual kings differ between scholars by a decade or more. The
-  source added so far shows that King Azes's coins come from Gandhara and eastern
-  Afghanistan and that an era named after him began in 48/47 or 47/46 BCE (an
-  older view put it at 58/57 BCE). It does not itself say that Azes or Maues were
-  Sakas, or that Sakas held Arachosia, so the claim is rated only "weakly
-  supported" until a source for those parts is added.
+  the dates of individual kings differ between scholars by a decade or more. One
+  source shows that King Azes's coins come from Gandhara and eastern Afghanistan,
+  and that an era named after him began in 48/47 or 47/46 BCE (an older view put
+  it at 58/57 BCE).
+
+  A detailed study of the coins (Dobbins 1972) treats Maues and the Azes family as
+  Saka kings who ruled Gandhara and Taxila one after the other, with two Indo-Greek
+  kings in between. It finds no clear link between the two families. Before taking
+  Gandhara, the Azes family struck coins in Sakastan and Arachosia (the Kandahar
+  region). Their names are best explained from the Saka language of Khotan, so they
+  spoke a Saka dialect, not Parthian, although their first overlord, Vonones, had a
+  Parthian name.
+
+  It is rated "fairly well supported" rather than "well supported" because the main
+  source for the Saka identity is a thesis from 1972. Some of its dates have since
+  been revised, and a recent overview should be added.
 status: unverified
 verification_note: >
   UNVERIFIED — needs source check: Falk & Bennett 2009 was read (abstract and
-  p. 198). Still needed: a source stating that Maues and Azes were Saka
-  (Indo-Scythian) kings, and one for Saka rule in Arachosia (candidates: Dobbins
-  1972; Encyclopaedia Iranica "Indo-Scythian dynasty"; both in the review queue).
-strength: weak
+  p. 198). Dobbins 1972 was read 2026-11-29 in the repository's OCR text (ch. III
+  from p. 38; ch. IV pp. 49–51; ch. V p. 66). Still useful: a recent overview such as
+  the Encyclopaedia Iranica entry "Indo-Scythian dynasty" (in the review queue).
+strength: moderate
 category: history
 populations: [indo-scythians, saka]
 regions: [gandhara, arachosia]
@@ -38,6 +48,15 @@ citations:
     relation: supports
     locator: Abstract; p. 198
     note: Azes's coins come from Gandhara and eastern Afghanistan; the Azes era began in 48/47 or 47/46 BCE.
+  - source: dobbins-1972
+    evidence_level: secondary-scholarship
+    relation: supports
+    locator: ch. III (Maues), from p. 38; ch. IV, pp. 49–51; ch. V, p. 66
+    note: >
+      "After Maues had ruled Gandhara-Taxila two Indo-Greeks reigned there before the Azes
+      group of Sakas conquered the region" (p. 66); the Azes group first struck coins in
+      Sakastan-Arachosia, and their names show "these people spoke a Saka dialect, not
+      Parthian" (pp. 49–50).
 related_claims:
   - claim: sakastan-land-of-the-sakas
     relation: supports
