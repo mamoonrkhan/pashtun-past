@@ -9,7 +9,10 @@ statement: >
   their name is an early form of "Pakhtun" / "Pashtun".
 discussion: >
   A popular and long-standing identification, based on the similar names and
-  the eastern location. Open questions: whether the sound changes from
+  the eastern location. One early statement of it is in H. W. Bellew's 1891 survey:
+  "The Paktiya of Herodotus is clearly the" Pashtun name, which he derived from a
+  Persian word for "mountain". He offers no sound-change evidence for either step,
+  and his derivation from "mountain" is his own suggestion. Open questions: whether the sound changes from
   "Paktu-" to "Pashtun/Pakhtun" fit known Pashto sound history; whether
   Herodotus's Paktyes were one people or several (see the western Paktyike);
   and the 2,000-year gap between Herodotus and the first Pashtun texts. Some
@@ -44,6 +47,11 @@ citations:
     relation: context
     locator: Histories 3.93
     note: A second Paktyike near Armenia complicates the identification.
+  - source: bellew-1891
+    evidence_level: secondary-scholarship
+    relation: supports
+    locator: pp. 198–199
+    note: Argues that Herodotus's Paktyika is the Pashtun country and that the Paktyes' name is the Pashtun name; based on name resemblance.
 related_claims:
   - claim: herodotus-names-paktyes
     relation: depends-on
