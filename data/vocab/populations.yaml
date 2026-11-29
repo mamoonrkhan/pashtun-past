@@ -25,6 +25,12 @@
   aliases: [Pactyans, Paktues]
   description: A people named by Herodotus (5th century BCE) in the Achaemenid Empire's eastern lands.
 
+- id: pasiani
+  name: Pasiani
+  kind: ethnonym
+  aliases: [Pasianoi]
+  description: One of the nomad peoples that Strabo (early 1st century CE) says took Bactria from the Greeks; the reading of the name is uncertain.
+
 - id: eastern-iranian-speakers
   name: Eastern Iranian speakers
   kind: linguistic-group
