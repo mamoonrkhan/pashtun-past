@@ -1,0 +1,61 @@
+id: strabo-names-pasiani
+title: Strabo names the Pasiani among the nomads who took Bactria from the Greeks
+plain: >
+  The Greek geographer Strabo, writing about 2,000 years ago, lists four nomad peoples
+  who took Bactria from the Greek kings: the Asii, Pasiani, Tochari and Sacarauli. He
+  says they came from beyond the Syr Darya river, in Saka country.
+statement: >
+  Strabo (Geography 11.8.2) says that the best known of the nomads were those who took
+  Bactria from the Greeks: the Asii, Pasiani, Tochari and Sacarauli, who came from beyond
+  the Iaxartes (Syr Darya), from country next to the Sacae and Sogdians that the Sacae
+  had held.
+discussion: >
+  This claim is only about what the text says. Because "Pasiani" sounds a little like
+  "Pashtun", some people link the two, but the atlas has not yet read a source that
+  makes that argument, so it isn't a separate claim here.
+
+  There are reasons for caution. The reading of the name is uncertain: an older
+  translation prints "Pasiani, (Asiani?)", suggesting it may be a copying error for
+  another form of the name Asii. Strabo places these peoples' homeland north of the
+  Syr Darya, far from the Pashtun lands. And, as with the Paktyes, a similar-sounding
+  name isn't evidence of descent on its own.
+
+  The passage does show that ancient writers saw the fall of Greek Bactria as the work
+  of several nomad peoples linked to the Sacae (Sakas). Dobbins (1972) dates the main
+  nomad invasion south of the Oxus to about 130 BCE.
+status: unverified
+verification_note: >
+  UNVERIFIED — needs source check: a pre-check (2026-11-29, Perseus TEI on GitHub) found
+  11.8.2 saying what is cited in the Jones translation, the Greek text and the Hamilton &
+  Falconer translation. A person should confirm it in a printed edition, and look for
+  modern discussion of the reading "Pasiani" and of any proposed link to the Pashtuns (a
+  lead, not yet read: K. C. Sagar, Foreign Influence on Ancient India, 1992).
+strength: strong
+category: history
+populations: [pasiani, saka, scythians]
+regions: [bactria, sogdiana]
+period:
+  start: -130
+  end: 23
+  approximate: true
+  label: Nomad conquest of Bactria (c. 130 BCE) to Strabo's writing (early 1st century CE)
+  periods: [hellenistic, saka-parthian]
+citations:
+  - source: strabo-geography
+    evidence_level: primary-historical-text
+    relation: supports
+    locator: Geography 11.8.2
+    note: >
+      "the Asii, Pasiani, Tochari, and Sacarauli, who originally came from the country on the
+      other side of the Iaxartes River" (Jones); the Hamilton & Falconer translation queries
+      the reading as "(Asiani?)".
+  - source: dobbins-1972
+    evidence_level: secondary-scholarship
+    relation: context
+    locator: p. 51
+    note: No evidence of permanent Saka incursions south of the Oxus before c. 130 BCE.
+related_claims:
+  - claim: persians-called-scythians-saka
+    relation: supports
+    note: Strabo too treats the Sacae as one group among the Scythians.
+tags: [ethnonym, classical-sources, saka]

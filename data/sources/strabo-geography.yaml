@@ -1,0 +1,26 @@
+id: strabo-geography
+title: Geography
+authors: [Strabo, "Jones, H. L. (trans.)"]
+year: 20
+source_type: primary-text
+peer_reviewed: false
+venue: Loeb Classical Library, Harvard University Press (Jones translation), online in Perseus's open TEI edition
+edition: >
+  H. L. Jones's English translation (Loeb), as encoded by the Perseus Digital Library on
+  GitHub (PerseusDL/canonical-greekLit, tlg0099.tlg001.perseus-eng3, CC BY-SA 4.0). Also
+  compared with the Greek text (perseus-grc2) and the older Hamilton & Falconer translation
+  (perseus-eng4).
+url: https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0099/tlg001
+summary: >
+  A Greek description of the known world, written under Augustus and Tiberius. Book 11
+  covers the Caspian region, Bactria and the steppe nomads. The composition date is
+  approximate (early 1st century CE).
+verification:
+  status: unverified
+  notes: >
+    Read 2026-11-29 in the Perseus TEI files on GitHub. 11.8.2 (Jones): "the best known of the
+    nomads are those who took away Bactriana from the Greeks, I mean the Asii, Pasiani,
+    Tochari, and Sacarauli, who originally came from the country on the other side of the
+    Iaxartes River that adjoins that of the Sacae and the Sogdiani and was occupied by the
+    Sacae." Greek: Ἄσιοι καὶ Πασιανοὶ καὶ Τόχαροι καὶ Σακάραυλοι. Hamilton & Falconer print
+    "Pasiani, (Asiani?)", querying the reading. A person should confirm in a printed edition.
