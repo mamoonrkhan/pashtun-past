@@ -16,12 +16,18 @@ discussion: >
   about 130 BCE, and dates the first Saka coins in Sakastan to perhaps 115 BCE.
   Dobbins dates Isidore of Charax's mention of "the Sakastane of the Sakai Skythai" to
   no earlier than about 26 BCE; Daffina put it shortly before 77 CE.
+
+  Isidore's own text is a list of stages along the road east across the Parthian
+  empire. It reaches "Sacastana of the Scythian Sacae", where "the royal residence of
+  the Sacae" was, and next Arachosia, which "the Parthians call White India". That
+  road ended in Arachosia, the edge of Parthian rule.
 status: unverified
 verification_note: >
   UNVERIFIED — needs source check: Thomas 1906, pp. 188–191, was read in a
   scan; Dobbins 1972, pp. 50–51, in the repository's OCR text (2026-11-29). Still
-  useful: scholarship since 1972 on the date of Saka settlement in Sistan, and the
-  passage in Isidore of Charax (Parthian Stations, § 18).
+  useful: scholarship since 1972 on the date of Saka settlement in Sistan. Isidore,
+  §§ 18–19, read 2026-11-29 in Schoff's 1914 translation (OCR of the Internet Archive
+  scan).
 strength: strong
 category: history
 populations: [saka]
@@ -40,6 +46,13 @@ citations:
     note: >
       Sakas settled "in this region, afterwards known as Sakastana, now Sistan";
       the name "is first recorded by Isidor of Charax in the time of Augustus".
+  - source: isidore-parthian-stations
+    evidence_level: primary-historical-text
+    relation: supports
+    locator: §§ 18–19 (Schoff 1914, c. p. 9)
+    note: >
+      "Beyond is Sacastana of the Scythian Sacae … in that place is the royal residence of the
+      Sacae"; then "Beyond is Arachosia … the Parthians call this White India".
   - source: dobbins-1972
     evidence_level: secondary-scholarship
     relation: supports
