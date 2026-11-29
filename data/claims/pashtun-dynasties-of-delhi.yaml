@@ -12,8 +12,10 @@ statement: >
   had become a sovereign.
 discussion: >
   These are among the best-documented events of Pashtun history. The dates here come
-  from the preface of Dorn's 1829 translation; a modern history of the Delhi
-  Sultanate and of Sher Shah should be added. The Makhzan-i Afghani is an Afghan
+  from the preface of Dorn's 1829 translation. A modern study of Pashtun nobles
+  under the Mughals (Joshi, summarised by Manalaï) also describes Afghan dynasties
+  as having reigned over India before the Mughals; a modern history with exact
+  dates for the Lodis and Sher Shah should still be added. The Makhzan-i Afghani is an Afghan
   history written at the Mughal court (one copy is titled "Tareekh Khanjehan Lodi
   wa Makhzen Afghani", after the Mughal noble Khan Jahan Lodi), so its account of
   these dynasties is not neutral.
@@ -43,6 +45,11 @@ citations:
     relation: supports
     locator: Introduction (before ch. I)
     note: "Until Sultan Behlol Lodi's accession, \"no one amongst them having raised himself to sovereignty\"."
+  - source: manalai-2003
+    evidence_level: secondary-scholarship
+    relation: supports
+    locator: § 1
+    note: Summary of Joshi's study of Pashtun nobles under the Mughals (1526–1707), "heirs of the Afghan dynasties that reigned over India before the coming of the Mughals".
 related_claims:
   - claim: lost-tribes-tradition-makhzan
     relation: refines
