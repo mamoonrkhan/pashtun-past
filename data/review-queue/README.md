@@ -22,6 +22,13 @@ A person has to look at each candidate first.
 
 Rejected entries stay in the queue so the script doesn't suggest them again.
 
+If you add a source by hand that was also waiting in the queue, run
+`python scripts/discover_sources.py tidy` (add `--dry-run` to preview). It marks pending
+entries that match an existing source by DOI, by a chapter DOI of a book that's already a
+source, or by an identical title of four or more words (which catches a preprint whose
+journal version was added). Anything less certain, such as a preprint that changed its
+title, is left for a person to mark.
+
 ## Running a search
 
 ```

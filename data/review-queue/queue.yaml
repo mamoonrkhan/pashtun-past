@@ -174,25 +174,6 @@
   reviewer_note: For hephthalite-abdali-link. Host (refubium.fu-berlin.de) uses Anubis to block AI scrapers;
     needs a human reader.
   key: doi:10.17169/refubium-12565
-- suggested_id: kuzmina-2007-3
-  status: pending
-  title: Chapter One. History of research on the Andronovo culture
-  authors:
-  - Kuz’Mina, E.E.
-  - Mallory, J.P.
-  year: 2007
-  venue: The Origin of the Indo-Iranians
-  doi: 10.1163/ej.9789004160545.i-763.5
-  url: https://doi.org/10.1163/ej.9789004160545.i-763.5
-  source_type: book-chapter
-  found_via:
-  - 'crossref: Andronovo culture'
-  - 'openalex: Andronovo culture'
-  score: 4
-  first_seen: '2026-11-25'
-  summary: ''
-  reviewer_note: ''
-  key: doi:10.1163/ej.9789004160545.i-763.5
 - suggested_id: lecturer-2022
   status: pending
   title: Commitment in Pashto Short Stories
@@ -233,53 +214,6 @@
   summary: ''
   reviewer_note: ''
   key: doi:10.65150/ep-jsshrs/v2e6/2026-17
-- suggested_id: guarino-vignon-2021
-  status: pending
-  title: Genetic Continuity of Indo-Iranian Speakers Since the Iron Age in Southern Central Asia
-  authors:
-  - Guarino-Vignon, Perle
-  - Marchi, Nina
-  - Bendezu-Sarmiento, Julio
-  - Heyer, Evelyne
-  - Bon, Céline
-  year: 2021
-  venue: ''
-  doi: 10.1101/2021.11.04.466891
-  url: https://doi.org/10.1101/2021.11.04.466891
-  source_type: preprint
-  found_via:
-  - 'crossref: Iron Age southern Central Asia genetic continuity Indo-Iranian'
-  - 'europepmc: Iron Age southern Central Asia genetic continuity Indo-Iranian'
-  score: 4
-  first_seen: '2026-11-26'
-  summary: ''
-  reviewer_note: ''
-  key: doi:10.1101/2021.11.04.466891
-- suggested_id: a-2025
-  status: pending
-  title: 'Genetic insights into Iron Age Saka culture: Ancient DNA analysis of the Boz-Barmak burial ground,
-    Kyrgyzstan'
-  authors:
-  - Rymbekova A
-  - Gelabert P
-  - Llanos-Lizcano A
-  - Balakrishnan K
-  - Hämmerle M
-  - et al.
-  year: 2025
-  venue: bioRxiv
-  doi: 10.1101/2025.11.03.686206
-  url: https://doi.org/10.1101/2025.11.03.686206
-  source_type: preprint
-  found_via:
-  - 'europepmc: ancient DNA Central Asia South Asia'
-  - 'europepmc: Scythian ancient genomes'
-  - 'europepmc: Saka nomads Iron Age'
-  score: 4
-  first_seen: '2026-11-25'
-  summary: ''
-  reviewer_note: ''
-  key: doi:10.1101/2025.11.03.686206
 - suggested_id: frumkin-1970
   status: pending
   title: 'Historical Excursus: The Kushan Empire'
@@ -392,42 +326,6 @@
   summary: ''
   reviewer_note: ''
   key: doi:10.47191/ijcsrr/v6-i6-50
-- suggested_id: avanesova-2020
-  status: pending
-  title: The Zeravshan regional variant of the Bactria-Margiana Archaeological Complex
-  authors:
-  - Avanesova, Nona A.
-  year: 2020
-  venue: The World of the Oxus Civilization
-  doi: 10.4324/9781315193359-28
-  url: https://doi.org/10.4324/9781315193359-28
-  source_type: book-chapter
-  found_via:
-  - 'crossref: Bactria Margiana Archaeological Complex'
-  - 'openalex: Bactria Margiana Archaeological Complex'
-  score: 4
-  first_seen: '2026-11-25'
-  summary: ''
-  reviewer_note: ''
-  key: doi:10.4324/9781315193359-28
-- suggested_id: karrer-2012
-  status: pending
-  title: 1. The Pashtun Element in Afghan Society
-  authors:
-  - Karrer, Leo
-  year: 2012
-  venue: Pashtun Traditions versus Western Perceptions
-  doi: 10.4000/books.iheid.546
-  url: https://doi.org/10.4000/books.iheid.546
-  source_type: book-chapter
-  found_via:
-  - 'crossref: Pashtun population genetics'
-  - 'crossref: Afghanistan ethnic groups Y-chromosome Pashtun'
-  score: 3
-  first_seen: '2026-11-26'
-  summary: ''
-  reviewer_note: ''
-  key: doi:10.4000/books.iheid.546
 - suggested_id: ghosh-2016
   status: pending
   title: Indo‐Scythian (Saka) Kingdom
@@ -781,24 +679,6 @@
   summary: ''
   reviewer_note: ''
   key: doi:10.1007/978-3-030-58292-0_10532
-- suggested_id: kuzmina-2007-2
-  status: pending
-  title: Appendix One. The chronology of the Andronovo culture
-  authors:
-  - Kuz’Mina, E.E.
-  - Mallory, J.P.
-  year: 2007
-  venue: The Origin of the Indo-Iranians
-  doi: 10.1163/ej.9789004160545.i-763.119
-  url: https://doi.org/10.1163/ej.9789004160545.i-763.119
-  source_type: book-chapter
-  found_via:
-  - 'crossref: Andronovo culture'
-  score: 2
-  first_seen: '2026-11-25'
-  summary: ''
-  reviewer_note: ''
-  key: doi:10.1163/ej.9789004160545.i-763.119
 - suggested_id: mahsud-2023
   status: pending
   title: Archaeological Importance of Swabi as Integral part of the Gandhara Civilization
@@ -1093,25 +973,6 @@
   summary: ''
   reviewer_note: ''
   key: doi:10.1163/ej.9789004154513.i-548.74
-- suggested_id: kuzmina-2007-4
-  status: pending
-  title: Chapter Ten. The ethnogenesis of the indo-iranians and the ethnic attribution of the Andronovo
-    culture
-  authors:
-  - Kuz’Mina, E.E.
-  - Mallory, J.P.
-  year: 2007
-  venue: The Origin of the Indo-Iranians
-  doi: 10.1163/ej.9789004160545.i-763.43
-  url: https://doi.org/10.1163/ej.9789004160545.i-763.43
-  source_type: book-chapter
-  found_via:
-  - 'crossref: Andronovo culture'
-  score: 2
-  first_seen: '2026-11-25'
-  summary: ''
-  reviewer_note: ''
-  key: doi:10.1163/ej.9789004160545.i-763.43
 - suggested_id: jeyaraj-2019
   status: pending
   title: Christianity in South and Central Asia
@@ -2334,24 +2195,6 @@
   summary: ''
   reviewer_note: ''
   key: doi:10.14258/tpai(2019)4(28).-08
-- suggested_id: lyonnet-2020
-  status: pending
-  title: Questioning the Oxus Civilization or Bactria-Margiana Archaeological Culture (BMAC)
-  authors:
-  - Lyonnet, Bertille
-  - Dubova, Nadezhda A.
-  year: 2020
-  venue: The World of the Oxus Civilization
-  doi: 10.4324/9781315193359-3
-  url: https://doi.org/10.4324/9781315193359-3
-  source_type: book-chapter
-  found_via:
-  - 'crossref: Bactria Margiana Archaeological Complex'
-  score: 2
-  first_seen: '2026-11-26'
-  summary: ''
-  reviewer_note: ''
-  key: doi:10.4324/9781315193359-3
 - suggested_id: savinov-2018
   status: pending
   title: Reference site of the Andronovo culture in the Kemerovo oblast
@@ -2732,23 +2575,6 @@
   summary: ''
   reviewer_note: ''
   key: doi:10.15366/isimu2013.16.006
-- suggested_id: antonova-2020
-  status: pending
-  title: Some thoughts on the imaginary representations in the Bactria-Margiana Archaeological Culture
-  authors:
-  - Antonova, Elena V.
-  year: 2020
-  venue: The World of the Oxus Civilization
-  doi: 10.4324/9781315193359-9
-  url: https://doi.org/10.4324/9781315193359-9
-  source_type: book-chapter
-  found_via:
-  - 'crossref: Bactria Margiana Archaeological Complex'
-  score: 2
-  first_seen: '2026-11-25'
-  summary: ''
-  reviewer_note: ''
-  key: doi:10.4324/9781315193359-9
 - suggested_id: toncheva-2022
   status: pending
   title: Spatio-temporal dynamics of pathogenic variants associated with monogenic disorders reconstructed
@@ -3419,23 +3245,6 @@
   summary: ''
   reviewer_note: ''
   key: doi:10.1515/9783111427614-012
-- suggested_id: muradov-2020
-  status: pending
-  title: The architecture of the Bactria-Margiana Archaeological Culture
-  authors:
-  - Muradov, Ruslan G.
-  year: 2020
-  venue: The World of the Oxus Civilization
-  doi: 10.4324/9781315193359-8
-  url: https://doi.org/10.4324/9781315193359-8
-  source_type: book-chapter
-  found_via:
-  - 'crossref: Bactria Margiana Archaeological Complex'
-  score: 2
-  first_seen: '2026-11-25'
-  summary: ''
-  reviewer_note: ''
-  key: doi:10.4324/9781315193359-8
 - suggested_id: bakels-2016
   status: pending
   title: The contents of ceramic vessels in the Bactria-Margiana Archaeological Complex, Turkmenistan
@@ -3835,6 +3644,49 @@
   first_seen: '2026-11-26'
   summary: ''
   reviewer_note: Added as a source by the maintainer pre-check (English abstract read; body in Russian).
+- suggested_id: kuzmina-2007-3
+  status: promoted
+  title: Chapter One. History of research on the Andronovo culture
+  authors:
+  - Kuz’Mina, E.E.
+  - Mallory, J.P.
+  year: 2007
+  venue: The Origin of the Indo-Iranians
+  doi: 10.1163/ej.9789004160545.i-763.5
+  url: https://doi.org/10.1163/ej.9789004160545.i-763.5
+  source_type: book-chapter
+  found_via:
+  - 'crossref: Andronovo culture'
+  - 'openalex: Andronovo culture'
+  score: 4
+  first_seen: '2026-11-25'
+  summary: ''
+  reviewer_note: 'Covered by data/sources/kuzmina-2007.yaml: the same work, or a chapter of it (cite it
+    with a chapter locator). Marked by tidy.'
+  key: doi:10.1163/ej.9789004160545.i-763.5
+- suggested_id: guarino-vignon-2021
+  status: promoted
+  title: Genetic Continuity of Indo-Iranian Speakers Since the Iron Age in Southern Central Asia
+  authors:
+  - Guarino-Vignon, Perle
+  - Marchi, Nina
+  - Bendezu-Sarmiento, Julio
+  - Heyer, Evelyne
+  - Bon, Céline
+  year: 2021
+  venue: ''
+  doi: 10.1101/2021.11.04.466891
+  url: https://doi.org/10.1101/2021.11.04.466891
+  source_type: preprint
+  found_via:
+  - 'crossref: Iron Age southern Central Asia genetic continuity Indo-Iranian'
+  - 'europepmc: Iron Age southern Central Asia genetic continuity Indo-Iranian'
+  score: 4
+  first_seen: '2026-11-26'
+  summary: ''
+  reviewer_note: 'Covered by data/sources/guarino-vignon-2022.yaml: the same work, or a chapter of it
+    (cite it with a chapter locator). Marked by tidy.'
+  key: doi:10.1101/2021.11.04.466891
 - suggested_id: guarino-vignon-2022
   status: promoted
   title: Genetic continuity of Indo-Iranian speakers since the Iron Age in southern Central Asia
@@ -3857,6 +3709,51 @@
   summary: ''
   reviewer_note: Already added as data/sources/guarino-vignon-2022.yaml (read by maintainer pre-check).
   key: doi:10.1038/s41598-021-04144-4
+- suggested_id: a-2025
+  status: promoted
+  title: 'Genetic insights into Iron Age Saka culture: Ancient DNA analysis of the Boz-Barmak burial ground,
+    Kyrgyzstan'
+  authors:
+  - Rymbekova A
+  - Gelabert P
+  - Llanos-Lizcano A
+  - Balakrishnan K
+  - Hämmerle M
+  - et al.
+  year: 2025
+  venue: bioRxiv
+  doi: 10.1101/2025.11.03.686206
+  url: https://doi.org/10.1101/2025.11.03.686206
+  source_type: preprint
+  found_via:
+  - 'europepmc: ancient DNA Central Asia South Asia'
+  - 'europepmc: Scythian ancient genomes'
+  - 'europepmc: Saka nomads Iron Age'
+  score: 4
+  first_seen: '2026-11-25'
+  summary: ''
+  reviewer_note: Preprint of rymbekova-2026 (published in Scientific Reports with a new title); checked
+    by hand.
+  key: doi:10.1101/2025.11.03.686206
+- suggested_id: avanesova-2020
+  status: promoted
+  title: The Zeravshan regional variant of the Bactria-Margiana Archaeological Complex
+  authors:
+  - Avanesova, Nona A.
+  year: 2020
+  venue: The World of the Oxus Civilization
+  doi: 10.4324/9781315193359-28
+  url: https://doi.org/10.4324/9781315193359-28
+  source_type: book-chapter
+  found_via:
+  - 'crossref: Bactria Margiana Archaeological Complex'
+  - 'openalex: Bactria Margiana Archaeological Complex'
+  score: 4
+  first_seen: '2026-11-25'
+  summary: ''
+  reviewer_note: 'Covered by data/sources/lyonnet-dubova-2020.yaml: the same work, or a chapter of it
+    (cite it with a chapter locator). Marked by tidy.'
+  key: doi:10.4324/9781315193359-28
 - suggested_id: firasat-2006
   status: promoted
   title: Y-chromosomal evidence for a limited Greek contribution to the Pathan population of Pakistan
@@ -3880,6 +3777,24 @@
   summary: ''
   reviewer_note: Already added as data/sources/firasat-2007.yaml (read by maintainer pre-check).
   key: doi:10.1038/sj.ejhg.5201726
+- suggested_id: karrer-2012
+  status: promoted
+  title: 1. The Pashtun Element in Afghan Society
+  authors:
+  - Karrer, Leo
+  year: 2012
+  venue: Pashtun Traditions versus Western Perceptions
+  doi: 10.4000/books.iheid.546
+  url: https://doi.org/10.4000/books.iheid.546
+  source_type: book-chapter
+  found_via:
+  - 'crossref: Pashtun population genetics'
+  - 'crossref: Afghanistan ethnic groups Y-chromosome Pashtun'
+  score: 3
+  first_seen: '2026-11-26'
+  summary: ''
+  reviewer_note: Chapter 1 of karrer-2012, cited with a chapter locator; checked by hand.
+  key: doi:10.4000/books.iheid.546
 - suggested_id: cristofaro-2013
   status: promoted
   title: 'Afghan Hindu Kush: Where Eurasian Sub-Continent Gene Flows Converge'
@@ -3990,6 +3905,45 @@
   summary: ''
   reviewer_note: Already added as data/sources/gnecchi-ruscone-2021.yaml (read by maintainer pre-check).
   key: doi:10.1126/sciadv.abe4414
+- suggested_id: kuzmina-2007-2
+  status: promoted
+  title: Appendix One. The chronology of the Andronovo culture
+  authors:
+  - Kuz’Mina, E.E.
+  - Mallory, J.P.
+  year: 2007
+  venue: The Origin of the Indo-Iranians
+  doi: 10.1163/ej.9789004160545.i-763.119
+  url: https://doi.org/10.1163/ej.9789004160545.i-763.119
+  source_type: book-chapter
+  found_via:
+  - 'crossref: Andronovo culture'
+  score: 2
+  first_seen: '2026-11-25'
+  summary: ''
+  reviewer_note: 'Covered by data/sources/kuzmina-2007.yaml: the same work, or a chapter of it (cite it
+    with a chapter locator). Marked by tidy.'
+  key: doi:10.1163/ej.9789004160545.i-763.119
+- suggested_id: kuzmina-2007-4
+  status: promoted
+  title: Chapter Ten. The ethnogenesis of the indo-iranians and the ethnic attribution of the Andronovo
+    culture
+  authors:
+  - Kuz’Mina, E.E.
+  - Mallory, J.P.
+  year: 2007
+  venue: The Origin of the Indo-Iranians
+  doi: 10.1163/ej.9789004160545.i-763.43
+  url: https://doi.org/10.1163/ej.9789004160545.i-763.43
+  source_type: book-chapter
+  found_via:
+  - 'crossref: Andronovo culture'
+  score: 2
+  first_seen: '2026-11-25'
+  summary: ''
+  reviewer_note: 'Covered by data/sources/kuzmina-2007.yaml: the same work, or a chapter of it (cite it
+    with a chapter locator). Marked by tidy.'
+  key: doi:10.1163/ej.9789004160545.i-763.43
 - suggested_id: juras-2017
   status: promoted
   title: Diverse origin of mitochondrial lineages in Iron Age Black Sea Scythians
@@ -4035,6 +3989,25 @@
   summary: ''
   reviewer_note: Added as a source by the maintainer pre-check (2026-11-26).
   key: doi:10.1093/molbev/msab216
+- suggested_id: lyonnet-2020
+  status: promoted
+  title: Questioning the Oxus Civilization or Bactria-Margiana Archaeological Culture (BMAC)
+  authors:
+  - Lyonnet, Bertille
+  - Dubova, Nadezhda A.
+  year: 2020
+  venue: The World of the Oxus Civilization
+  doi: 10.4324/9781315193359-3
+  url: https://doi.org/10.4324/9781315193359-3
+  source_type: book-chapter
+  found_via:
+  - 'crossref: Bactria Margiana Archaeological Complex'
+  score: 2
+  first_seen: '2026-11-26'
+  summary: ''
+  reviewer_note: 'Covered by data/sources/lyonnet-dubova-2020.yaml: the same work, or a chapter of it
+    (cite it with a chapter locator). Marked by tidy.'
+  key: doi:10.4324/9781315193359-3
 - suggested_id: jarve-2019
   status: promoted
   title: Shifts in the Genetic Landscape of the Western Eurasian Steppe Associated with the Beginning
@@ -4058,3 +4031,39 @@
   summary: ''
   reviewer_note: Added as a source by the maintainer pre-check (2026-11-26).
   key: doi:10.1016/j.cub.2019.06.019
+- suggested_id: antonova-2020
+  status: promoted
+  title: Some thoughts on the imaginary representations in the Bactria-Margiana Archaeological Culture
+  authors:
+  - Antonova, Elena V.
+  year: 2020
+  venue: The World of the Oxus Civilization
+  doi: 10.4324/9781315193359-9
+  url: https://doi.org/10.4324/9781315193359-9
+  source_type: book-chapter
+  found_via:
+  - 'crossref: Bactria Margiana Archaeological Complex'
+  score: 2
+  first_seen: '2026-11-25'
+  summary: ''
+  reviewer_note: 'Covered by data/sources/lyonnet-dubova-2020.yaml: the same work, or a chapter of it
+    (cite it with a chapter locator). Marked by tidy.'
+  key: doi:10.4324/9781315193359-9
+- suggested_id: muradov-2020
+  status: promoted
+  title: The architecture of the Bactria-Margiana Archaeological Culture
+  authors:
+  - Muradov, Ruslan G.
+  year: 2020
+  venue: The World of the Oxus Civilization
+  doi: 10.4324/9781315193359-8
+  url: https://doi.org/10.4324/9781315193359-8
+  source_type: book-chapter
+  found_via:
+  - 'crossref: Bactria Margiana Archaeological Complex'
+  score: 2
+  first_seen: '2026-11-25'
+  summary: ''
+  reviewer_note: 'Covered by data/sources/lyonnet-dubova-2020.yaml: the same work, or a chapter of it
+    (cite it with a chapter locator). Marked by tidy.'
+  key: doi:10.4324/9781315193359-8
