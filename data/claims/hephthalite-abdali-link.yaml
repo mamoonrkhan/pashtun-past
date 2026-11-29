@@ -3,23 +3,35 @@ title: The Abdali (Durrani) Pashtuns descend from or are named after the Hephtha
 plain: >
   The Hephthalites, sometimes called the "White Huns", ruled Bactria and the lands
   around it about 1,500 years ago. Some writers link them to the Abdali tribe, the
-  old name of the Durrani Pashtuns. We haven't yet added a source we could read
-  on this, so the idea isn't rated.
+  old name of the Durrani Pashtuns. The main early source for the idea rests on
+  similar-sounding names and itself offers another explanation, so it is only
+  weakly supported.
 statement: >
   The Abdali Pashtuns, later called Durrani, descend from the Hephthalites, or take
   their name from them.
 discussion: >
   The Hephthalites ruled Bactria and neighbouring regions in the 5th–6th centuries
   CE. Links between their name and "Abdali" are based mainly on similar-sounding
-  names, which on their own are weak evidence (compare the Paktyes question). The
-  atlas needs scholarship on the Hephthalites and on the origin of the Abdali name
-  before rating this.
+  names, which on their own are weak evidence (compare the Paktyes question).
+
+  The idea appears in H. W. Bellew's 1891 survey of Afghan tribes. In one place he
+  writes as if it were settled: the Abdali ("Haital Hun") held the Herat region in
+  the early centuries CE, then moved east to the Sulaiman range around the 9th
+  century. Elsewhere he says only that the name "is supposed to represent" the
+  Ephthalites of Byzantine writers, and that "it is just as likely" to come from an
+  Indian (Rajput) source. Bellew proposed ancient origins for many tribal names in
+  this way, mostly from name resemblances, and he gives no evidence for the
+  migration.
+
+  The atlas still needs modern scholarship on the Hephthalites and on the origin of
+  the Abdali name before this could rate higher.
 status: unverified
 verification_note: >
-  UNVERIFIED — needs source check: find scholarship arguing for and against the
-  link (a candidate, "The Hephthalites", Freie Universität Berlin 2010, is in the
-  review queue; its host blocks AI agents).
-strength: unknown
+  UNVERIFIED — needs source check: Bellew 1891 (pp. 158, 175) read 2026-11-29 in
+  the Internet Archive OCR text. Still needed: modern scholarship for and against
+  the link (a candidate, "The Hephthalites", Freie Universität Berlin 2010, is in
+  the review queue; its host blocks AI agents).
+strength: weak
 category: origin-theory
 populations: [pashtuns]
 regions: [bactria, gandhara]
@@ -29,7 +41,17 @@ period:
   approximate: true
   label: Hephthalite period, c. mid-5th to mid-6th centuries CE (dates vary by author)
   periods: [early-islamic]
-citations: []
+citations:
+  - source: bellew-1891
+    evidence_level: secondary-scholarship
+    relation: supports
+    locator: p. 175
+    note: The Herat region "was occupied by the Abdali (Haital Hun)" in the early centuries CE; they moved east "about the ninth century perhaps".
+  - source: bellew-1891
+    evidence_level: secondary-scholarship
+    relation: context
+    locator: p. 158
+    note: The name Abdal "is supposed to represent" the Ephthalites, "but it is just as likely to derive from a Rajput source".
 related_claims:
   - claim: durrani-monarchy-founded-1747
     relation: refines
