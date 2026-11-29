@@ -28,7 +28,9 @@ Being a good citizen:
     time the server asks for.
   * Requests identify the project with a User-Agent. Contact details are only
     sent if YOU set DISCOVERY_CONTACT_EMAIL (Crossref and OpenAlex give faster
-    service to clients that do). GitHub searches use GITHUB_TOKEN if it is set.
+    service to clients that do). GitHub searches use GITHUB_TOKEN if it is set,
+    and OpenAlex searches use OPENALEX_API_KEY if it is set. The script never
+    signs up for keys or accounts; you create and set them yourself.
 """
 from __future__ import annotations
 
@@ -152,8 +154,7 @@ class PoliteClient:
             self._wait_turn(parts.netloc)
             resp = self.fetch(url, hdrs)
             if resp.status in (429, 503) and attempt < 3:
-                retry_after = resp.headers.get("Retry-After", "")
-                wait = min(float(retry_after) if retry_after.isdigit() else 5.0 * (attempt + 1), 60.0)
+                wait = min(retry_wait(resp) or 5.0 * (attempt + 1), 60.0)
                 self.log(f"  … {parts.netloc} asked us to slow down; waiting {wait:.0f}s")
                 self.sleep(wait)
                 continue
@@ -161,6 +162,19 @@ class PoliteClient:
                 raise urllib.error.HTTPError(url, resp.status, f"HTTP {resp.status}", None, None)
             return resp.body
         raise urllib.error.HTTPError(url, 429, "still rate-limited after retries", None, None)
+
+
+def retry_wait(resp: Response) -> float | None:
+    """How long the server asked us to wait: the standard Retry-After header, or
+    a "retryAfter" number in a JSON body (OpenAlex does this). None if neither."""
+    header = resp.headers.get("Retry-After", "").strip()
+    if header.isdigit():
+        return float(header)
+    try:
+        value = json.loads(resp.body).get("retryAfter")
+    except (ValueError, AttributeError):
+        return None
+    return float(value) if isinstance(value, (int, float)) and value >= 0 else None
 
 
 # --------------------------------------------------------------------------
@@ -240,6 +254,9 @@ def search_openalex(client: PoliteClient, query: str, limit: int, since: int | N
     params = {"search": query, "per-page": limit,
               "select": "id,doi,display_name,authorships,publication_year,primary_location,type",
               **contact_params()}
+    key = os.environ.get("OPENALEX_API_KEY", "").strip()
+    if key:
+        params["api_key"] = key
     if since:
         params["filter"] = f"publication_year:>{since - 1}"
     data = json.loads(client.get("https://api.openalex.org/works?" + urllib.parse.urlencode(params)))
