@@ -237,6 +237,33 @@ def test_promote_only_approved_with_summary(tmp_data):
     assert statuses == {"a-2021": "promoted", "b-2021": "approved", "c-2021": "pending"}
 
 
+def test_tidy_marks_entries_already_in_sources(tmp_data):
+    (tmp_data / "sources" / "book-2007.yaml").write_text(yaml.safe_dump(
+        {"id": "book-2007", "title": "A fake book about tests", "doi": "10.0000/book"}))
+    (tmp_data / "sources" / "paper-2022.yaml").write_text(yaml.safe_dump(
+        {"id": "paper-2022", "title": "Fake continuity of test speakers since the Iron Age", "doi": "10.0000/pub"}))
+    base = {"authors": ["Testova, A."], "year": 2021, "source_type": "journal-article", "venue": "",
+            "url": None, "found_via": ["crossref: x"], "summary": "", "reviewer_note": "", "key": "k",
+            "status": "pending", "score": 1}
+    queue = [
+        dict(base, suggested_id="ch", title="Chapter One", doi="10.0000/book.5"),           # chapter of the book
+        dict(base, suggested_id="pre", title="Fake Continuity of Test Speakers Since the Iron Age",
+             doi="10.0000/preprint"),                                                       # preprint, same title
+        dict(base, suggested_id="other", title="Chapter One", doi="10.0000/bookish"),      # not a chapter
+        dict(base, suggested_id="short", title="A fake book", doi=None),                   # title too short to match
+        dict(base, suggested_id="done", title="A fake book about tests", doi=None, status="rejected"),
+    ]
+    qpath = tmp_data / "review-queue" / "queue.yaml"
+    ds.save_queue(qpath, queue)
+    ds.cmd_tidy(argparse.Namespace(dry_run=True), log=lambda *_: None)
+    assert all(e["status"] in ("pending", "rejected") for e in yaml.safe_load(qpath.read_text()))
+    ds.cmd_tidy(argparse.Namespace(dry_run=False), log=lambda *_: None)
+    after = {e["suggested_id"]: e for e in yaml.safe_load(qpath.read_text())}
+    assert {k: e["status"] for k, e in after.items()} == {
+        "ch": "promoted", "pre": "promoted", "other": "pending", "short": "pending", "done": "rejected"}
+    assert "book-2007" in after["ch"]["reviewer_note"] and "paper-2022" in after["pre"]["reviewer_note"]
+
+
 def test_promoted_source_passes_validation(tmp_data):
     """A promoted file must be a valid source file."""
     from jsonschema import Draft202012Validator

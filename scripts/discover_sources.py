@@ -5,6 +5,7 @@ Run:
   python scripts/discover_sources.py search --apis openalex --limit 5 --since 2015
   python scripts/discover_sources.py search --dry-run    # print, don't write the queue
   python scripts/discover_sources.py promote             # turn approved entries into source files
+  python scripts/discover_sources.py tidy [--dry-run]    # mark entries already added by hand
 
 How it works:
   1. Reads the searches from data/review-queue/queries.yaml.
@@ -384,17 +385,43 @@ def title_matches(title: str, require: list[str], exclude: list[str] = ()) -> bo
     return not require or any(fold(w) in t for w in require)
 
 
+def existing_key_map() -> dict[str, str]:
+    """Map each key (DOI / normalised title) of a source in data/sources/ to its ID."""
+    out = {}
+    for p in sorted((DATA_DIR / "sources").glob("*.yaml")):
+        s = load_yaml(p) or {}
+        sid = s.get("id", p.stem)
+        out[f"id:{sid}"] = sid
+        if s.get("doi"):
+            out[f"doi:{s['doi'].lower()}"] = sid
+        if s.get("title"):
+            out[f"title:{norm_title(s['title'])}"] = sid
+    return out
+
+
 def existing_keys() -> tuple[set[str], set[str]]:
     """Keys (DOI / normalised title) and IDs of sources already in data/sources/."""
-    keys, ids = set(), set()
-    for p in (DATA_DIR / "sources").glob("*.yaml"):
-        s = load_yaml(p) or {}
-        ids.add(s.get("id", p.stem))
-        if s.get("doi"):
-            keys.add(f"doi:{s['doi'].lower()}")
-        if s.get("title"):
-            keys.add(f"title:{norm_title(s['title'])}")
-    return keys, ids
+    m = existing_key_map()
+    return {k for k in m if not k.startswith("id:")}, set(m.values())
+
+
+def already_added(entry: dict, key_map: dict[str, str]) -> str | None:
+    """The ID of an existing source that a queue entry duplicates, or None.
+
+    Matches on DOI (including a chapter DOI that extends a book's DOI with "." or
+    "-"), or on the normalised title when it is at least four words long
+    (short titles such as "Kushan Empire" are too generic to match on safely). The
+    title match also catches a preprint whose journal version was added by hand."""
+    doi = (entry.get("doi") or "").lower()
+    if doi and f"doi:{doi}" in key_map:
+        return key_map[f"doi:{doi}"]
+    for key, sid in key_map.items():      # a chapter of a book that is already a source
+        if doi and key.startswith("doi:") and doi.startswith(key[4:]) and doi[len(key) - 4] in ".-":
+            return sid
+    title = norm_title(entry.get("title", ""))
+    if len(title.split()) >= 4 and f"title:{title}" in key_map:
+        return key_map[f"title:{title}"]
+    return None
 
 
 def load_queue(path: Path) -> list[dict]:
@@ -530,6 +557,29 @@ def cmd_promote(args, log=print) -> int:
     return 0
 
 
+def cmd_tidy(args, log=print) -> int:
+    """Mark pending queue entries that are already in data/sources/ (added by hand)."""
+    queue_path = QUEUE_DIR / "queue.yaml"
+    queue = load_queue(queue_path)
+    key_map = existing_key_map()
+    marked = 0
+    for e in queue:
+        if e.get("status") != "pending":
+            continue
+        sid = already_added(e, key_map)
+        if sid:
+            log(f"  = {e['title'][:70]} -> {sid}")
+            if not args.dry_run:
+                e["status"] = "promoted"
+                e["reviewer_note"] = (f"Covered by data/sources/{sid}.yaml: the same work, or a chapter "
+                                      f"of it (cite it with a chapter locator). Marked by tidy.")
+            marked += 1
+    if not args.dry_run:
+        save_queue(queue_path, queue)
+    log(f"{'Would mark' if args.dry_run else 'Marked'} {marked} pending entr{'y' if marked == 1 else 'ies'} as already added.")
+    return 0
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -539,8 +589,10 @@ def main(argv=None) -> int:
     s.add_argument("--since", type=int, help="only works published in or after this year")
     s.add_argument("--dry-run", action="store_true", help="print results without changing the queue")
     sub.add_parser("promote", help="turn approved queue entries into data/sources/ files")
+    t = sub.add_parser("tidy", help="mark pending entries that are already in data/sources/")
+    t.add_argument("--dry-run", action="store_true", help="list matches without changing the queue")
     args = ap.parse_args(argv)
-    return cmd_search(args) if args.cmd == "search" else cmd_promote(args)
+    return {"search": cmd_search, "promote": cmd_promote, "tidy": cmd_tidy}[args.cmd](args)
 
 
 if __name__ == "__main__":
